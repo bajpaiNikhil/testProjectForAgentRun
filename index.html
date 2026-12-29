@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Goldset: labelled or synthetic data</title>
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="bot" viewBox="0 0 20 50"><path fill="currentColor" d="M7 0h6v13q6 4 6 11v26H1V24q0-7 6-11z"/><path fill="#fff" d="M1 29h18v11H1z"/></symbol></svg>
+<header><a class="brand" href="#">Goldset</a><h1>Get your data labelled, or get new data made. Find your kind of data below.</h1><a href="#ask" data-want="A quote">Ask for a quote</a></header>
+<main>
+<table>
+<colgroup><col class="k"><col class="raw"><col><col></colgroup>
+<thead><tr><th scope="col">Kind of data</th><th scope="col" class="rawc">As it arrives, before any work</th>
+<th scope="col" class="lab"><h2>Labelling</h2><p>You have data. We mark what is in it.</p><a class="btn" href="#ask" data-offer="Labelling" data-want="A sample">Get a labelled sample</a></th>
+<th scope="col" class="syn"><h2>Synthetic data</h2><p>You lack data. We make new examples.</p><a class="btn" href="#ask" data-offer="Synthetic data" data-want="A sample">Get a synthetic sample</a></th></tr></thead>
+<tbody>
+<tr><th scope="row">Photos</th>
+<td class="rawc"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Shop shelf with five bottles and a gap"><path fill="#e4e9e7" d="M0 0h260v78H0z"/><path fill="#7b6a58" d="M0 66h260v8H0z"/><g color="#1f6d52"><use href="#bot" x="16" y="16" width="20" height="50"/><use href="#bot" x="50" y="16" width="20" height="50"/><use href="#bot" x="84" y="16" width="20" height="50"/></g><g color="#b8472a"><use href="#bot" x="188" y="16" width="20" height="50"/><use href="#bot" x="222" y="16" width="20" height="50"/></g></svg></td>
+<td class="lab"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="The same shelf with bottles and the empty space marked"><path fill="#f4f6f5" d="M0 0h260v78H0z"/><path fill="#7b6a58" d="M0 66h260v8H0z"/><g color="#1f6d52"><use href="#bot" x="16" y="16" width="20" height="50"/><use href="#bot" x="50" y="16" width="20" height="50"/><use href="#bot" x="84" y="16" width="20" height="50"/></g><g color="#b8472a"><use href="#bot" x="188" y="16" width="20" height="50"/><use href="#bot" x="222" y="16" width="20" height="50"/></g><g fill="none" stroke="#17211f" stroke-width="2"><path d="M12 13h28v54H12zM46 13h28v54H46zM80 13h28v54H80zM184 13h28v54h-28zM218 13h28v54h-28z"/></g><path d="M114 13h64v54h-64z" fill="#fff" stroke="#9b310d" stroke-width="3"/><text x="124" y="45" fill="#9b310d">empty</text></svg></td>
+<td class="syn"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="A generated dim shelf with one fallen bottle, already labelled"><path fill="#24383a" d="M0 0h260v78H0z"/><path fill="#8d7a66" d="M0 66h260v8H0z"/><g color="#e1a23a"><use href="#bot" x="18" y="16" width="20" height="50"/><use href="#bot" x="206" y="16" width="20" height="50"/></g><g color="#66b89c" transform="rotate(90 105 56)"><use href="#bot" x="95" y="31" width="20" height="50"/></g><path d="M74 42h62v26H74z" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="5 3"/><text x="74" y="34" fill="#fff">fallen, dim light</text></svg></td></tr>
+<tr><th scope="row">Text</th><td class="rawc data">Parcel 4471 came open. I want my money back.</td>
+<td class="lab data">Parcel <mark>4471</mark> <mark>came open</mark>. I want my money back.<br><span class="tag">wants: refund</span></td>
+<td class="syn data">box was ripped when it got here, can u refund me??<br><span class="tag">wants: refund</span></td></tr>
+<tr><th scope="row">Audio</th>
+<td class="rawc"><svg viewBox="0 0 260 60" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Plain sound wave"><path stroke="#17211f" stroke-width="4" d="M6 24v12M16 14v32M26 8v44M36 20v20M46 12v36M56 22v16M66 10v40M76 24v12M96 26v8M106 16v28M116 10v40M126 20v20M136 14v32M146 6v48M156 22v16M176 18v24M186 20v20M196 17v26M206 20v20M216 18v24M226 21v18M236 18v24M246 20v20"/></svg></td>
+<td class="lab"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Sound wave split into voice 1, voice 2 and traffic"><g stroke-width="4"><path stroke="#9b310d" d="M6 24v12M16 14v32M26 8v44M36 20v20M46 12v36M56 22v16M66 10v40M76 24v12"/><path stroke="#0a4a9e" d="M96 26v8M106 16v28M116 10v40M126 20v20M136 14v32M146 6v48M156 22v16"/><path stroke="#4c5753" d="M176 18v24M186 20v20M196 17v26M206 20v20M216 18v24M226 21v18M236 18v24M246 20v20"/></g><text x="4" y="74" fill="#8a2a0a">voice 1</text><text x="94" y="74" fill="#0a4a9e">voice 2</text><text x="174" y="74" fill="#3b4642">traffic</text></svg></td>
+<td class="syn"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Generated sound wave of a whisper over a running tap"><g stroke="#0c574a" stroke-width="4"><path d="M6 26v8M16 22v16M26 24v12M36 18v24M46 23v14M56 25v10M66 20v20M76 26v8M86 22v16M96 24v12M106 26v8"/><path stroke-dasharray="4 3" d="M126 8v44M136 12v36M146 7v46M156 11v38M166 8v44M176 12v36M186 7v46M196 10v40M206 8v44M216 12v36M226 7v46M236 11v38M246 8v44"/></g><g fill="#0c4d42"><text x="4" y="74">whisper</text><text x="124" y="74">running tap</text></g></svg></td></tr>
+<tr><th scope="row">Tables</th><td class="rawc data"><div class="mini"><span>09:14</span><span>shop</span><span>12.40</span><span>03:12</span><span>online</span><span>880.00</span></div></td>
+<td class="lab data"><div class="mini"><span>09:14</span><span>12.40</span><b>normal</b><span>03:12</span><span>880.00</span><b><mark>check</mark></b></div></td>
+<td class="syn data"><div class="mini"><span>02:47</span><span>615.00</span><b>check</b><span>11:30</span><span>8.95</span><b>normal</b><span>04:05</span><span>702.50</span><b>check</b></div></td></tr>
+<tr><th scope="row">Sensor logs</th>
+<td class="rawc"><svg viewBox="0 0 260 60" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Plain vibration trace"><path fill="none" stroke="#17211f" stroke-width="2" d="m0 30 10-5 10 9 10-8 10 7 10-6 10 5 10-6 10 8 10-7 10 6 10-5 10 5 10-22 8 42 8-46 8 48 8-40 8 26 10-9 10 6 10-7 10 6 10-5 10 5 10-5 10 4"/></svg></td>
+<td class="lab"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Vibration trace with the worn bearing section marked"><path fill="#fff" stroke="#9b310d" stroke-width="2" d="M118 2h62v56h-62z"/><path fill="none" stroke="#17211f" stroke-width="2" d="m0 30 10-5 10 9 10-8 10 7 10-6 10 5 10-6 10 8 10-7 10 6 10-5 10 5 10-22 8 42 8-46 8 48 8-40 8 26 10-9 10 6 10-7 10 6 10-5 10 5 10-5 10 4"/><text x="118" y="74" fill="#8a2a0a">worn bearing</text></svg></td>
+<td class="syn"><svg viewBox="0 0 260 78" preserveAspectRatio="xMinYMid meet" role="img" aria-label="Generated trace of a slowly growing fault"><path fill="none" stroke="#0c574a" stroke-width="2.5" d="m0 30 12-3 12 6 12-7 12 9 12-11 12 13 12-15 12 17 12-19 12 21 12-23 12 26 12-29 12 31 12-34 12 37 12-40 12 43 12-45 12 46 8-24"/><text x="0" y="74" fill="#0c4d42">slowly growing fault</text></svg></td></tr>
+</tbody>
+</table>
+<section class="pick"><div><h2>Which one do you need?</h2>
+<div class="rule"><span>You have files, but nothing says what is in them.</span><span class="lab">Labelling</span></div>
+<div class="rule"><span>The case you care about hardly ever gets recorded.</span><span class="syn">Synthetic data</span></div>
+<div class="rule"><span>Your real records are too private to pass around.</span><span class="syn">Synthetic data</span></div>
+<div class="rule"><span>You have some of it, with gaps.</span><span class="both">Labelling, then synthetic</span></div></div></section>
+<section class="ask" id="ask"><div><h2>Ask for a sample or a quote</h2><p>Start with a sample if you want to judge the work first. Ask for a quote if you already know what you need.</p><p>Your kind of data is not in the sheet? Describe it anyway and we will tell you if we can do it.</p></div>
+<div><form action="mailto:hehehaha@example.com" method="post" enctype="text/plain">
+<fieldset><legend>What do you need?</legend><label class="lab"><input type="radio" name="offer" value="Labelling" checked>Labelling</label><label class="syn"><input type="radio" name="offer" value="Synthetic data">Synthetic data</label></fieldset>
+<label class="field">Send me<select name="want"><option>A sample</option><option>A quote</option></select></label>
+<label class="field">Describe the data<textarea name="data" placeholder="Shelf photos from our shops. We want every empty space marked."></textarea></label>
+<label class="field">Your email<input type="email" name="email" autocomplete="email" required></label>
+<button class="btn">Send request</button></form><p id="request-status" role="status"></p></div></section>
+</main>
+<footer><b>Goldset</b><a href="mailto:hehehaha@example.com">hehehaha@example.com</a><span>Examples are illustrations, not customer data.</span></footer>
+</body>
+</html>
